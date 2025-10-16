@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <!--  ===== CSS ===== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <link rel="stylesheet" href="idestyle.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="header-top">
+<h1>APTI <span>TEST</span></h1>
+</div>
+<div class="topmenu" style="width: 1370px">
+<ul>
+  <li><a href="ui.html">Home</a></li>
+  <li><a href="aboutus.html">About&nbsp;Us</a></li>
+  <li><a href="contact.html">Contact</a></li>
+</ul>
+</div><br><br>
+
+  <section id="ide">
+    <div id="fileDialog" style="display:none">
+      <ul id="fileList"></ul>
+      <button id="cancelBtn">Cancel</button>
+    </div>
+    
+    <textarea id="source"  rows="15" cols="500">
+/*Perform the program for factorial*/
+#include<stdio.h>
+int main()
+{
+    printf("Hii");
+}
+            
+</textarea>
+
+    <h4 id="lable" style="font-size: 25px;margin-top: 1.5%;margin-left: 2.5%">Language
+
+    <select id="lang" style="font-size: 25px;margin-top: 1.5%;margin-left: 2.5%">
+        <option selected>C</option>
+      </select>
+      </h4>
+
+    <h4 id="lable"  cols="500" style="font-size: 25px;margin-top: 1.5%;margin-left: 2.5%">Input 
+    <textarea id="input" cols="80"></textarea></h4>
+
+    </br></br>
+    <button id="run" onclick="run()" style="background-color: green;color: white">Run (Ctrl + Enter)</button>
+
+    <h4 id="op">Output</h4>
+    <textarea readonly id="output"></textarea>
+
+   
+    </section>
+
+
+    <!-- Javascript file -->
+
+    <script src="ide.js"></script>
+</body>
+</html>
